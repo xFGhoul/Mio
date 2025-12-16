@@ -1,3 +1,5 @@
 @echo off
 
-uv run textual run --dev src/mio.py
+cls
+
+cargo run --bin ui
