@@ -1,0 +1,6 @@
+[
+{
+  "directory": "c:\\Users\\ghoul\\dev\\Mio",
+  "arguments": ["C:\\Program Files (x86)\\Microsoft Visual Studio\\2022\\BuildTools\\VC\\Tools\\MSVC\\14.44.35207\\bin\\HostX64\\x64\\cl.exe", "/c", "/nologo", "/MD", "/O2", "/std:c++23preview", "/EHsc", "/IC:\\Users\\ghoul\\AppData\\Local\\.xmake\\packages\\i\\imgui\\v1.92.9+b-docking\\76069bb1b4b34f97b5c8460e0bda3f13\\include", "/IC:\\Users\\ghoul\\AppData\\Local\\.xmake\\packages\\i\\imgui\\v1.92.9+b-docking\\76069bb1b4b34f97b5c8460e0bda3f13\\include\\imgui", "/IC:\\Users\\ghoul\\AppData\\Local\\.xmake\\packages\\i\\imgui\\v1.92.9+b-docking\\76069bb1b4b34f97b5c8460e0bda3f13\\include\\backends", "/IC:\\Users\\ghoul\\AppData\\Local\\.xmake\\packages\\i\\imgui\\v1.92.9+b-docking\\76069bb1b4b34f97b5c8460e0bda3f13\\include\\misc\\cpp", "/DNDEBUG", "/Fobuild\\.objs\\Mio\\windows\\x64\\release\\src\\main.cpp.obj", "src\\main.cpp"],
+  "file": "src\\main.cpp"
+}]
